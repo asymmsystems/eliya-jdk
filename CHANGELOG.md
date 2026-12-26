@@ -19,4 +19,4 @@ All notable releases of Eliya are documented here. Newest first.
 **Provenance:**
 - `conf/security/java.security` is bit-identical to upstream (PATCHES.md section 6).
 - Release artefacts signed with the Eliya release key (Ed25519, ADR-00002).
-- Builds are bit-for-bit reproducible from the source tarball attached to this release.
+- Builds are bit-for-bit reproducible. To get the source, see the source code offer in README.md.
