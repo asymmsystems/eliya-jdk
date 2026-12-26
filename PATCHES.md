@@ -1,6 +1,8 @@
 # Eliya Patches
 
-This document describes the patch surface Eliya adds on top of upstream OpenJDK 25 source. The upstream source passes the Java SE 25 Technology Compatibility Kit (TCK), but TCK conformance is a property of a specific built binary, not of source code; the Eliya binary's own TCK run under the OpenJDK Community TCK License Agreement (OCTLA) is a Phase 2 deliverable. Patches are maintained on the `eliya/25` branch of a private mirror; a public diff URL will be added here once that mirror is public-readable. Until then, security researchers and packagers can request the patch series at `security@asymm.systems`.
+This document describes the patch surface Eliya adds on top of upstream OpenJDK 25 source. The upstream source passes the Java SE 25 Technology Compatibility Kit (TCK), but TCK conformance is a property of a specific built binary, not of source code; the Eliya binary's own TCK run under the OpenJDK Community TCK License Agreement (OCTLA) is a Phase 2 deliverable.
+
+**Source code offer.** Eliya JDK 25.0.3 is licensed under the GNU General Public License, version 2, with the Classpath Exception. ASYMM (PVT) LTD, which trades as Asymm Systems, will give any third party a complete machine-readable copy of the corresponding source code of this release, with the scripts used to control its compilation and installation, under the terms of sections 1 and 2 of that licence, on a medium customarily used for software interchange. This offer is valid for at least three years from 26 December 2026, and for each copy for at least three years from the day on which you received it. We charge no more than our cost of physically performing the source distribution. To ask for the source, write to eliya@asymm.systems and name the release.
 
 ## 1. Flag Taxonomy
 
